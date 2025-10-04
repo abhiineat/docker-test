@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files
+.env
+
+# Docker volumes / local DB
+pgdata/
+*.sqlite
+
+# Build / dist
+dist/
+build/
+
+# MacOS
+.DS_Store
+
+# Docker system files
+docker-compose.override.yml
